@@ -4,3 +4,4 @@
 | `/spells` | POST | list of spells to add | success status, error message | admin-only; adds spells from list to database, overwrites duplicates based on spell name |
 | `/spells/custom/add` | POST | user, list of spells to add | success status, error message | adds a user's custom spells to their account |
 | `/spells/custom/get` | POST | user | success status, error message, spells | returns a user's custom spells |
+| `/spells/lists` | GET | none | list of spell list names | spell lists are named for the class[es] that learn/cast from them |
